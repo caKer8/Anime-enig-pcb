@@ -17,7 +17,7 @@
   </tr>
   <tr>
     <td align="center"><a href="./07-okabe-v1.2-original/README.md"><img src="./07-okabe-v1.2-original/steins-gate-okabe-v1.2-original-front-and-back.png" alt="冈部伦太郎 V1.2 原创版" width="150"><br>07 · 冈部伦太郎 V1.2</a><br><small>caKer · 原创</small><br><a href="./07-okabe-v1.2-original/README.md">版本说明</a></td>
-    <td colspan="2" align="center"><small>另有 7 个成员分支位置预留，见下方科技树</small></td>
+    <td align="center"><a href="./08-mayuri-v1.2-original/README.md"><img src="./08-mayuri-v1.2-original/steins-gate-mayuri-v1.2-original-front-and-back.png" alt="椎名真由理 V1.2 原创版" width="150"><br>07 · 椎名真由理 V1.2</a><br><small>caKer · 原创</small><br><a href="./08-mayuri-v1.2-original/README.md">版本
   </tr>
 </table>
 
@@ -32,7 +32,7 @@ flowchart LR
     S12["05 · 铃羽 V1.2<br/>caKer 装饰精修"]
     S20["06 · 铃羽 V2.0<br/>caKer NFC + LED 复刻"]
     OK["07 · 冈部伦太郎 V1.2<br/>caKer 原创"]
-    M08["08 · 成员预留 1"]
+    M08["08 · 椎名真由理 V1.2<br/>caKer 原创"]
     M09["09 · 成员预留 2"]
     M10["10 · 成员预留 3"]
     M11["11 · 成员预留 4"]
@@ -48,7 +48,7 @@ flowchart LR
     K12 -.->|红莉栖 V1.2 的铃羽系列延伸| S12
     K20 -.->|红莉栖 V2.0 电路与功能移植| S20
     S12 -.->|Labmem001| OK
-    S12 -.-> M08
+    S12 -.->|Labmem002| M08
     S12 -.-> M09
     S12 -.-> M10
     S12 -.-> M11
