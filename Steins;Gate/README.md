@@ -15,6 +15,10 @@
     <td align="center"><a href="./05-suzuha-v1.2-decorative/README.md"><img src="./05-suzuha-v1.2-decorative/steins-gate-suzuha-v1.2-decorative-front-and-back.png" alt="铃羽 V1.2 装饰精修版" width="150"><br>05 · 铃羽 V1.2</a><br><small>caKer 制作，社区版后续精修</small><br><a href="./05-suzuha-v1.2-decorative/README.md">版本说明</a></td>
     <td align="center"><a href="./06-suzuha-v2.0-nfc-led/README.md"><img src="./06-suzuha-v2.0-nfc-led/steins-gate-suzuha-v2.0-nfc-led-front-and-back.png" alt="铃羽 V2.0 NFC 与 LED" width="150"><br>06 · 铃羽 V2.0</a><br><small>caKer 制作，移植 NFC 与 LED 电路</small><br><a href="./06-suzuha-v2.0-nfc-led/README.md">版本说明</a></td>
   </tr>
+  <tr>
+    <td align="center"><a href="./07-okabe-v1.2-original/README.md"><img src="./07-okabe-v1.2-original/steins-gate-okabe-v1.2-original-front-and-back.png" alt="冈部伦太郎 V1.2 原创版" width="150"><br>07 · 冈部伦太郎 V1.2</a><br><small>caKer 原创角色设计</small><br><a href="./07-okabe-v1.2-original/README.md">版本说明</a></td>
+    <td colspan="2" align="center"><small>另有 7 个成员分支位置预留，见下方科技树</small></td>
+  </tr>
 </table>
 
 ## 科技树
@@ -27,6 +31,14 @@ flowchart LR
     S10["04 · 铃羽 V1.0<br/>ExplosioN 社区版"]
     S12["05 · 铃羽 V1.2<br/>caKer 装饰精修"]
     S20["06 · 铃羽 V2.0<br/>caKer NFC + LED"]
+    OK["07 · 冈部伦太郎 V1.2<br/>caKer 原创设计"]
+    M08["08 · 成员预留 1"]
+    M09["09 · 成员预留 2"]
+    M10["10 · 成员预留 3"]
+    M11["11 · 成员预留 4"]
+    M12["12 · 成员预留 5"]
+    M13["13 · 成员预留 6"]
+    M14["14 · 成员预留 7"]
 
     O -->|红莉栖改良| K12
     K12 -->|功能升级| K20
@@ -35,11 +47,19 @@ flowchart LR
     S12 -->|功能升级| S20
     K12 -.->|红莉栖 V1.2 的铃羽系列延伸| S12
     K20 -.->|红莉栖 V2.0 电路与功能移植| S20
+    S12 -.->|原创角色分支| OK
+    S12 -.-> M08
+    S12 -.-> M09
+    S12 -.-> M10
+    S12 -.-> M11
+    S12 -.-> M12
+    S12 -.-> M13
+    S12 -.-> M14
 
-    linkStyle 5,6 stroke:#526581,stroke-width:2px,stroke-dasharray:6 4
+    linkStyle 5,6,7,8,9,10,11,12,13,14 stroke:#526581,stroke-width:2px,stroke-dasharray:6 4
 ```
 
-实线表示同一角色版本的改良或延续关系。虚线表示铃羽版本对相应红莉栖版本的系列延伸或电路移植。
+实线表示同一角色版本的改良或延续关系。虚线表示跨角色的系列分支或电路移植。08–14 为其他未来成员预留的位置，图例、简介与版本链接会在对应设计完成后补充。
 
 ## 版本文件
 

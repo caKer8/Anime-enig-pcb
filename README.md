@@ -17,7 +17,7 @@ Anime-enig-pcb/
 
 ### [《命运石之门》](./Steins;Gate/README.md)
 
-目前收录红莉栖 V1.0、AimeeAngelia 发布的红莉栖 V1.2 与 V2.0，以及 ExplosioN 分享的铃羽社区 V1.0。caKer 制作的铃羽 V1.2 和 V2.0 分别延伸红莉栖对应版本，并沿铃羽分支继续发展。
+目前收录红莉栖 V1.0、AimeeAngelia 发布的红莉栖 V1.2 与 V2.0，以及 ExplosioN 分享的铃羽社区 V1.0。caKer 制作的铃羽 V1.2 和 V2.0 分别延伸红莉栖对应版本，并沿铃羽分支继续发展。冈部伦太郎 V1.2 为 caKer 原创设计，从铃羽 V1.2 分出新的成员系列分支，另预留 7 个成员位置。
 
 各版本节点与来源见[《命运石之门》科技树](./Steins;Gate/README.md)。
 
