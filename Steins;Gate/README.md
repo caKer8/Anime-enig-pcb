@@ -23,7 +23,7 @@
   <tr>
     <td align="center"><a href="./10-moeka-v1.2-original/README.md"><img src="./10-moeka-v1.2-original/steins-gate-moeka-v1.2-original-front-and-back.png" alt="桐生萌郁 V1.2 原创版" width="150"><br>10 · 桐生萌郁 V1.2</a><br><small>caKer · 原创</small><br><a href="./10-moeka-v1.2-original/README.md">版本说明</a></td>
     <td align="center"><a href="./11-ruka-v1.2-original/README.md"><img src="./11-ruka-v1.2-original/steins-gate-ruka-v1.2-original-front-and-back.png" alt="漆原琉华 V1.2 原创版" width="150"><br>11 · 漆原琉华 V1.2</a><br><small>caKer · 原创</small><br><a href="./11-ruka-v1.2-original/README.md">版本说明</a></td>
-    <td align="center"><a href="./12-feyris-v1.2-original/README.md">12 · 秋叶留未穗 V1.2</a><br><small>caKer · 待制作</small><br><a href="./12-feyris-v1.2-original/README.md">版本说明</a></td>
+    <td align="center"><a href="./12-feyris-v1.2-original/README.md"><img src="./12-feyris-v1.2-original/steins-gate-feyris-v1.2-original-front-and-back.png" alt="秋叶留未穗 V1.2 原创版" width="150"><br>12 · 秋叶留未穗 V1.2</a><br><small>caKer · 原创</small><br><a href="./12-feyris-v1.2-original/README.md">版本说明</a></td>
   </tr>
   <tr>
     <td align="center"><a href="./13-maho-v1.2-original/README.md">13 · 比屋定真帆 V1.2</a><br><small>caKer · 待制作</small><br><a href="./13-maho-v1.2-original/README.md">版本说明</a></td>
@@ -45,7 +45,7 @@ flowchart LR
     DAR["09 · 桥田至 V1.2<br/>Labmem003 · caKer 原创"]
     MOE["10 · 桐生萌郁 V1.2<br/>Labmem005 · caKer 原创"]
     RUK["11 · 漆原琉华 V1.2<br/>Labmem006 · caKer 原创"]
-    FEY["12 · 秋叶留未穗 V1.2<br/>Labmem007 · 待制作"]
+    FEY["12 · 秋叶留未穗 V1.2<br/>Labmem007 · caKer 原创"]
     MAH["13 · 比屋定真帆 V1.2<br/>Labmem009 · 待制作"]
 
     O -->|红莉栖改良| K12
