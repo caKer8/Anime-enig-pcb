@@ -26,7 +26,7 @@
     <td align="center"><a href="./12-feyris-v1.2-original/README.md"><img src="./12-feyris-v1.2-original/steins-gate-feyris-v1.2-original-front-and-back.png" alt="秋叶留未穗 V1.2 原创版" width="150"><br>12 · 秋叶留未穗 V1.2</a><br><small>caKer · 原创</small><br><a href="./12-feyris-v1.2-original/README.md">版本说明</a></td>
   </tr>
   <tr>
-    <td align="center"><a href="./13-maho-v1.2-original/README.md">13 · 比屋定真帆 V1.2</a><br><small>caKer · 待制作</small><br><a href="./13-maho-v1.2-original/README.md">版本说明</a></td>
+    <td align="center"><a href="./13-maho-v1.2-original/README.md"><img src="./13-maho-v1.2-original/steins-gate-maho-v1.2-original-front-and-back.png" alt="比屋定真帆 V1.2 原创版" width="150"><br>13 · 比屋定真帆 V1.2</a><br><small>caKer · 原创</small><br><a href="./13-maho-v1.2-original/README.md">版本说明</a></td>
   </tr>
 </table>
 
@@ -46,7 +46,7 @@ flowchart LR
     MOE["10 · 桐生萌郁 V1.2<br/>Labmem005 · caKer 原创"]
     RUK["11 · 漆原琉华 V1.2<br/>Labmem006 · caKer 原创"]
     FEY["12 · 秋叶留未穗 V1.2<br/>Labmem007 · caKer 原创"]
-    MAH["13 · 比屋定真帆 V1.2<br/>Labmem009 · 待制作"]
+    MAH["13 · 比屋定真帆 V1.2<br/>Labmem009 · caKer 原创"]
 
     O -->|红莉栖改良| K12
     K12 -->|功能升级| K20
