@@ -2,13 +2,13 @@
 
 牧濑红莉栖主题沉金 PCB 的功能扩展版本，加入无源 NFC 与暖橙 LED 背光。
 
-![红莉栖 V2.0 正面效果图](steins-gate-kurisu-v2.0-nfc-led-front.png)
+![红莉栖 V2.0 Gerber 渲染正反面验证图](steins-gate-kurisu-v2.0-nfc-led-front-and-back.png)
 
 ## 文件
 
 - [嘉立创 EDA 工程（EPro2）](steins-gate-kurisu-v2.0-nfc-led.epro2)
 - [Gerber 制造文件](steins-gate-kurisu-v2.0-nfc-led-gerber.zip)
-- [正面效果图](steins-gate-kurisu-v2.0-nfc-led-front.png)
+- [Gerber 渲染正反面验证图](steins-gate-kurisu-v2.0-nfc-led-front-and-back.png)
 
 ## 版本信息
 

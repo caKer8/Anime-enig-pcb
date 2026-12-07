@@ -8,7 +8,7 @@
   <tr>
     <td align="center"><a href="./01-kurisu-original/README.md"><img src="./01-kurisu-original/steins-gate-kurisu-v1.0-original-front-and-back.png" alt="红莉栖 V1.0 原始版" width="150"><br>01 · 红莉栖 V1.0</a><br><small>observer0703 发布的最早公开工程</small><br><a href="https://github.com/observer0703/-kurisu-enig-pcb/tree/main">GitHub 来源</a></td>
     <td align="center"><a href="./02-kurisu-v1.2-decorative/README.md"><img src="./02-kurisu-v1.2-decorative/steins-gate-kurisu-v1.2-decorative-front-and-back.png" alt="红莉栖 V1.2 装饰精修版" width="150"><br>02 · 红莉栖 V1.2</a><br><small>装饰精修版本</small><br><a href="https://github.com/AimeeAngelia/-kurisu-enig-pcb/blob/main/kurisu-enig-pcb/README.md">GitHub 来源</a></td>
-    <td align="center"><a href="./03-kurisu-v2.0-nfc-led/README.md"><img src="./03-kurisu-v2.0-nfc-led/steins-gate-kurisu-v2.0-nfc-led-front.png" alt="红莉栖 V2.0 NFC 与 LED" width="150"><br>03 · 红莉栖 V2.0</a><br><small>NFC 与 LED 功能版本</small><br><a href="https://github.com/AimeeAngelia/-kurisu-enig-pcb/blob/main/kurisu-enig-pcb/README.md">GitHub 来源</a></td>
+    <td align="center"><a href="./03-kurisu-v2.0-nfc-led/README.md"><img src="./03-kurisu-v2.0-nfc-led/steins-gate-kurisu-v2.0-nfc-led-front-and-back.png" alt="红莉栖 V2.0 NFC 与 LED 正反面效果图" width="150"><br>03 · 红莉栖 V2.0</a><br><small>AimeeAngelia · NFC 与 LED 功能版本</small><br><a href="https://github.com/AimeeAngelia/-kurisu-enig-pcb/blob/main/kurisu-enig-pcb/README.md">GitHub 来源</a></td>
   </tr>
   <tr>
     <td align="center"><a href="./04-suzuha-community-adaptation/README.md"><img src="./04-suzuha-community-adaptation/steins-gate-suzuha-v1.0-community-front-and-back.png" alt="铃羽 V1.0 社区版" width="150"><br>04 · 铃羽 V1.0 社区版</a><br><small>ExplosioN 的社区改编工程</small><br><a href="https://xiaoheihe.cn/app/bbs/link/194306051">小黑盒原帖</a></td>
@@ -27,7 +27,7 @@
 flowchart LR
     O["01 · 红莉栖 V1.0<br/>observer0703 原始版"]
     K12["02 · 红莉栖 V1.2<br/>装饰精修"]
-    K20["03 · 红莉栖 V2.0<br/>NFC + LED"]
+    K20["03 · 红莉栖 V2.0<br/>AimeeAngelia · NFC + LED"]
     S10["04 · 铃羽 V1.0<br/>ExplosioN 社区版"]
     S12["05 · 铃羽 V1.2<br/>caKer 装饰精修"]
     S20["06 · 铃羽 V2.0<br/>caKer NFC + LED"]
