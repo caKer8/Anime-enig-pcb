@@ -27,5 +27,5 @@ steins-gate-suzuha-v1.2-decorative-gerber.zip
 
 ## 来源关系
 
-- 上游版本：[铃羽社区改编版](../03-suzuha-community-adaptation/README.md)
-- 方法参考：[红莉栖改良版](../02-kurisu-refined/README.md)
+- 上游版本：[铃羽社区改编版](../04-suzuha-community-adaptation/README.md)
+- 方法参考：[红莉栖 V1.2 装饰精修版](../02-kurisu-v1.2-decorative/README.md)

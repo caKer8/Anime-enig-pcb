@@ -27,4 +27,4 @@ steins-gate-suzuha-v2.0-nfc-led-gerber.zip
 
 ## 来源关系
 
-- 上游版本：[铃羽 V1.2 装饰精修版](../04-suzuha-v1.2-decorative/README.md)
+- 上游版本：[铃羽 V1.2 装饰精修版](../05-suzuha-v1.2-decorative/README.md)

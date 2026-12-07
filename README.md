@@ -17,15 +17,15 @@ Anime-enig-pcb/
 
 ## 已收录作品
 
-### [《命运石之门》](Steins%3BGate/README.md)
+### [《命运石之门》](./Steins;Gate/README.md)
 
-目前收录红莉栖与铃羽相关的沉金 PCB 工程，包含原始来源、社区改编版、装饰精修版，以及 NFC + LED 功能扩展版。
+目前收录红莉栖 V1.0、AimeeAngelia 的 V1.2 与 V2.0，以及铃羽社区改编、V1.2 装饰精修和 V2.0 NFC + LED 工程。
 
-详细的版本关系见[《命运石之门》科技树](Steins%3BGate/README.md)。
+详细的版本关系见[《命运石之门》科技树](./Steins;Gate/README.md)。
 
 ## 工程文件
 
-工程文件、预览图、Gerber、BOM 和制造记录会在各作品的目录中逐步补充。
+各作品目录主要保存 EPro2 工程和 Gerber 制造文件，并附必要的预览图与版本说明，方便查找和使用。
 
 ## 许可与来源
 
