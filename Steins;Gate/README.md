@@ -17,7 +17,7 @@
   </tr>
   <tr>
     <td align="center"><a href="./07-okabe-v1.2-original/README.md"><img src="./07-okabe-v1.2-original/steins-gate-okabe-v1.2-original-front-and-back.png" alt="冈部伦太郎 V1.2 原创版" width="150"><br>07 · 冈部伦太郎 V1.2</a><br><small>caKer · 原创</small><br><a href="./07-okabe-v1.2-original/README.md">版本说明</a></td>
-    <td align="center"><a href="./08-mayuri-v1.2-original/README.md"><img src="./08-mayuri-v1.2-original/steins-gate-mayuri-v1.2-original-front-and-back.png" alt="椎名真由理 V1.2 原创版" width="150"><br>07 · 椎名真由理 V1.2</a><br><small>caKer · 原创</small><br><a href="./08-mayuri-v1.2-original/README.md">版本
+    <td align="center"><a href="./08-mayuri-v1.2-original/README.md"><img src="./08-mayuri-v1.2-original/steins-gate-mayuri-v1.2-original-front-and-back.png" alt="椎名真由理 V1.2 原创版" width="150"><br>08 · 椎名真由理 V1.2</a><br><small>caKer · 原创</small><br><a href="./08-mayuri-v1.2-original/README.md">版本
   </tr>
 </table>
 
@@ -31,14 +31,15 @@ flowchart LR
     S10["04 · 铃羽 V1.0<br/>ExplosioN 社区版"]
     S12["05 · 铃羽 V1.2<br/>caKer 装饰精修"]
     S20["06 · 铃羽 V2.0<br/>caKer NFC + LED 复刻"]
-    OK["07 · 冈部伦太郎 V1.2<br/>caKer 原创"]
-    M08["08 · 椎名真由理 V1.2<br/>caKer 原创"]
-    M09["09 · 成员预留 2"]
-    M10["10 · 成员预留 3"]
-    M11["11 · 成员预留 4"]
-    M12["12 · 成员预留 5"]
-    M13["13 · 成员预留 6"]
-    M14["14 · 成员预留 7"]
+    OK["07 · 冈部伦太郎 V1.2<br/>Labmem001 · caKer 原创"]
+    MAY["08 · 椎名真由理 V1.2<br/>Labmem002 · caKer 原创"]
+    DAR["09 · 桥田至 V1.2<br/>Labmem003 · 待制作"]
+    MOE["10 · 桐生萌郁 V1.2<br/>Labmem005 · 待制作"]
+    RUK["11 · 漆原琉华 V1.2<br/>Labmem006 · 待制作"]
+    FEY["12 · 秋叶留未穗 V1.2<br/>Labmem007 · 待制作"]
+    MAH["13 · 比屋定真帆 V1.2<br/>Labmem009 · 待制作"]
+    KAG["14 · 椎名篝 V1.2<br/>Labmem010 · 待制作"]
+    YUK["15 · 阿万音由季 V1.2<br/>Labmem011 · 待制作"]
 
     O -->|红莉栖改良| K12
     K12 -->|功能升级| K20
@@ -48,18 +49,19 @@ flowchart LR
     K12 -.->|红莉栖 V1.2 的铃羽系列延伸| S12
     K20 -.->|红莉栖 V2.0 电路与功能移植| S20
     S12 -.->|Labmem001| OK
-    S12 -.->|Labmem002| M08
-    S12 -.-> M09
-    S12 -.-> M10
-    S12 -.-> M11
-    S12 -.-> M12
-    S12 -.-> M13
-    S12 -.-> M14
+    S12 -.->|Labmem002| MAY
+    S12 -.->|Labmem003| DAR
+    S12 -.->|Labmem005| MOE
+    S12 -.->|Labmem006| RUK
+    S12 -.->|Labmem007| FEY
+    S12 -.->|Labmem009| MAH
+    S12 -.->|Labmem010| KAG
+    S12 -.->|Labmem011| YUK
 
-    linkStyle 5,6,7,8,9,10,11,12,13,14 stroke:#526581,stroke-width:2px,stroke-dasharray:6 4
+    linkStyle 5,6,7,8,9,10,11,12,13,14,15 stroke:#526581,stroke-width:2px,stroke-dasharray:6 4
 ```
 
-实线表示同一角色版本的改良或延续关系。虚线表示跨角色的系列分支或电路移植。08–14 为其他未来成员预留的位置，图例、简介与版本链接会在对应设计完成后补充。
+实线表示同一角色版本的改良或延续关系。虚线表示跨角色的系列分支或电路移植。07–15 为其余 Labmem 成员的原创/精修卡，按 Labmem 编号命名：001 冈部伦太郎、002 椎名真由理、003 桥田至、005 桐生萌郁、006 漆原琉华、007 秋叶留未穗、009 比屋定真帆、010 椎名篝、011 阿万音由季；红莉栖（004）与铃羽（008）见上方 01–06。缺号 004/008 即已在 01–06 完成的红莉栖与铃羽。
 
 ## 版本文件
 
