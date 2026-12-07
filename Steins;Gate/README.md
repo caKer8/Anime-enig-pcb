@@ -26,12 +26,12 @@
 ```mermaid
 flowchart LR
     O["01 · 红莉栖 V1.0<br/>observer0703 原始版"]
-    K12["02 · 红莉栖 V1.2<br/>装饰精修"]
+    K12["02 · 红莉栖 V1.2<br/>AimeeAngelia装饰精修"]
     K20["03 · 红莉栖 V2.0<br/>AimeeAngelia · NFC + LED"]
     S10["04 · 铃羽 V1.0<br/>ExplosioN 社区版"]
     S12["05 · 铃羽 V1.2<br/>caKer 装饰精修"]
-    S20["06 · 铃羽 V2.0<br/>caKer NFC + LED"]
-    OK["07 · 冈部伦太郎 V1.2<br/>caKer 原创设计"]
+    S20["06 · 铃羽 V2.0<br/>caKer NFC + LED 复刻"]
+    OK["07 · 冈部伦太郎 V1.2<br/>caKer 原创"]
     M08["08 · 成员预留 1"]
     M09["09 · 成员预留 2"]
     M10["10 · 成员预留 3"]
