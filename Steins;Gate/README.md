@@ -18,7 +18,7 @@
   <tr>
     <td align="center"><a href="./07-okabe-v1.2-original/README.md"><img src="./07-okabe-v1.2-original/steins-gate-okabe-v1.2-original-front-and-back.png" alt="冈部伦太郎 V1.2 原创版" width="150"><br>07 · 冈部伦太郎 V1.2</a><br><small>caKer · 原创</small><br><a href="./07-okabe-v1.2-original/README.md">版本说明</a></td>
     <td align="center"><a href="./08-mayuri-v1.2-original/README.md"><img src="./08-mayuri-v1.2-original/steins-gate-mayuri-v1.2-original-front-and-back.png" alt="椎名真由理 V1.2 原创版" width="150"><br>08 · 椎名真由理 V1.2</a><br><small>caKer · 原创</small><br><a href="./08-mayuri-v1.2-original/README.md">版本说明</a></td>
-    <td align="center"><a href="./09-daru-v1.2-original/README.md">09 · 桥田至 V1.2</a><br><small>caKer · 待制作</small><br><a href="./09-daru-v1.2-original/README.md">版本说明</a></td>
+    <td align="center"><a href="./09-daru-v1.2-original/README.md">09 · 桥田至 V1.2</a><br><small>caKer · 原创</small><br><a href="./09-daru-v1.2-original/README.md">版本说明</a></td>
   </tr>
   <tr>
     <td align="center"><a href="./10-moeka-v1.2-original/README.md">10 · 桐生萌郁 V1.2</a><br><small>caKer · 待制作</small><br><a href="./10-moeka-v1.2-original/README.md">版本说明</a></td>
@@ -42,7 +42,7 @@ flowchart LR
     S20["06 · 铃羽 V2.0<br/>caKer NFC + LED 复刻"]
     OK["07 · 冈部伦太郎 V1.2<br/>Labmem001 · caKer 原创"]
     MAY["08 · 椎名真由理 V1.2<br/>Labmem002 · caKer 原创"]
-    DAR["09 · 桥田至 V1.2<br/>Labmem003 · 待制作"]
+    DAR["09 · 桥田至 V1.2<br/>Labmem003 · caKer 原创"]
     MOE["10 · 桐生萌郁 V1.2<br/>Labmem005 · 待制作"]
     RUK["11 · 漆原琉华 V1.2<br/>Labmem006 · 待制作"]
     FEY["12 · 秋叶留未穗 V1.2<br/>Labmem007 · 待制作"]
