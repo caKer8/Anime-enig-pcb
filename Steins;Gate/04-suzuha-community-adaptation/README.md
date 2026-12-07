@@ -1,29 +1,35 @@
-# 铃羽社区改编版
+# 铃羽 V1.0 社区版
 
-这是 ExplosioN 制作并通过小黑盒社区分享的阿万音铃羽沉金 PCB 改编工程。
+这是 ExplosioN 分享的阿万音铃羽沉金 PCB 改编工程，社区帖子说明该设计由红莉栖助手 PCB 工程改编而来。
+
+![铃羽 V1.0 正反面效果图](./steins-gate-suzuha-v1.0-community-front-and-back.png)
 
 ## 版本信息
 
-- 作品：阿万音铃羽 / 《命运石之门》
-- 版本：社区改编版
-- 作者：ExplosioN
-- 类型：角色改编
-- 状态：社区来源
+| 项目 | 内容 |
+|---|---|
+| 作品 | 阿万音铃羽 / 《命运石之门》 |
+| 版本 | V1.0 社区版 |
+| 作者 | ExplosioN |
+| 类型 | 基于既有沉金通行证工程的角色改编 |
+| 文件 | EPro2 工程与正反面效果图 |
 
-## 文件
+## 工程文件
 
-当前目录暂不复制来源工程文件。后续补充时，统一使用以下命名方式：
+- [EPro2 工程](./steins-gate-suzuha-v1.0-community.epro2)
+- [正反面效果图](./steins-gate-suzuha-v1.0-community-front-and-back.png)
 
-```text
-steins-gate-suzuha-community-v1.0.<扩展名>
-steins-gate-suzuha-community-v1.0-gerber.zip
-```
+社区原帖未附 Gerber 文件，本目录因此不含该版本的 Gerber。
 
-## 来源
+## 社区来源
 
-- 小黑盒社区帖子固定链接：待补
-- [工程文件下载](https://pan.quark.cn/s/61629044c205)，提取码：`df82`
+![小黑盒社区帖子截图](./steins-gate-suzuha-v1.0-community-xiaoheihe-post.png)
 
-## 备注
+截图记录了 ExplosioN 发布的《阿万音铃羽PCB通行证》帖子及工程分享信息。[小黑盒原帖](https://xiaoheihe.cn/app/bbs/link/194306051)
 
-该版本是本仓库铃羽分支的原始输入，后续 V1.2 和 V2.0 均从这个方向继续整理和发展。
+帖子中列出的工程网盘为 [夸克网盘](https://pan.quark.cn/s/61629044c205)，提取码 `df82`。
+
+## 版本关系
+
+- 角色改编的上游参考为 [observer0703 的红莉栖 V1.0 工程](https://github.com/observer0703/-kurisu-enig-pcb/tree/main)。
+- 本社区版是铃羽分支的 V1.0 起点，后续由 caKer 制作的 [铃羽 V1.2](../05-suzuha-v1.2-decorative/README.md) 继续整理和扩展。

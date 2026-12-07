@@ -1,31 +1,23 @@
 # 铃羽 V1.2 装饰精修版
 
-这是在铃羽社区改编版基础上整理和精修的 V1.2 版本。
+![铃羽 V1.2 正反面预览](./steins-gate-suzuha-v1.2-decorative-front-and-back.png)
 
 ## 版本信息
 
-- 作品：阿万音铃羽 / 《命运石之门》
-- 版本：V1.2 Decorative
-- 作者：本项目制作
-- 类型：装饰精修
-- 状态：第二稿已完成，待实物打样验证
+| 项目 | 内容 |
+|---|---|
+| 作品 | 阿万音铃羽 / 《命运石之门》 |
+| 版本 | V1.2 Decorative，A+B 第二稿 |
+| 作者 | caKer |
+| 上游延续 | 铃羽 V1.0 社区版 |
+| 系列延伸 | 红莉栖 V1.2 装饰精修版 |
+| 状态 | 外观评审稿，实物打样与制造验证待完成 |
 
-## 主要变化
+铃羽 V1.2 从社区版铃羽工程继续发展，同时作为红莉栖 V1.2 装饰精修系列的铃羽延伸版本。第二稿更新了正反面人物与装饰图稿，并延续对应版本的沉金视觉方向。[铃羽 V1.0 社区版](../04-suzuha-community-adaptation/README.md) · [红莉栖 V1.2](../02-kurisu-v1.2-decorative/README.md)
 
-- 保留铃羽主题人物和沉金通行证的整体方向。
-- 重新整理装饰图层、丝印和版面细节。
-- 保留原始工程来源和版本关系，便于继续追溯。
+## 工程文件
 
-## 文件
+- [嘉立创 EDA EPro2 工程](./steins-gate-suzuha-v1.2-decorative.epro2)
+- [正反面预览](./steins-gate-suzuha-v1.2-decorative-front-and-back.png)
 
-当前目录暂留工程文件位置。后续文件统一使用：
-
-```text
-steins-gate-suzuha-v1.2-decorative.epro2
-steins-gate-suzuha-v1.2-decorative-gerber.zip
-```
-
-## 来源关系
-
-- 上游版本：[铃羽社区改编版](../04-suzuha-community-adaptation/README.md)
-- 方法参考：[红莉栖 V1.2 装饰精修版](../02-kurisu-v1.2-decorative/README.md)
+目前归档的 V1.2 文件没有 Gerber 输出，因此这里仅提供 EPro2 工程与预览图。
