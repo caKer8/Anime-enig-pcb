@@ -4,11 +4,50 @@
 
 ## 科技树
 
+GitHub 对 Mermaid 节点点击行为的支持可能受渲染设置影响，因此每个节点同时提供可点击的图例卡片。点击节点图片或节点名称都可以进入对应版本的 README。
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="./01-kurisu-original/README.md">
+        <img src="./01-kurisu-original/steins-gate-kurisu-v1.0-original-front-and-back.png" alt="红莉栖 V1.0 原始版" width="180">
+      </a><br>
+      <a href="./01-kurisu-original/README.md">01 · 红莉栖 V1.0</a>
+    </td>
+    <td align="center">→</td>
+    <td align="center">
+      <a href="./02-kurisu-refined/README.md">02 · 红莉栖改良版</a>
+    </td>
+    <td align="center">→</td>
+    <td align="center">
+      <a href="./03-suzuha-community-adaptation/README.md">03 · 铃羽社区改编版</a>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td align="center">↓</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td align="center">
+      <a href="./04-suzuha-v1.2-decorative/README.md">04 · 铃羽 V1.2</a>
+    </td>
+    <td align="center">→</td>
+    <td align="center">
+      <a href="./05-suzuha-v2.0-nfc-led/README.md">05 · 铃羽 V2.0 NFC + LED</a>
+    </td>
+  </tr>
+</table>
+
 ```mermaid
 flowchart LR
-    O["01 · observer0703<br/>原始红莉栖沉金 PCB"]
-    A["02 · AimeeAngelia<br/>红莉栖改良版"]
-    E["03 · ExplosioN<br/>铃羽社区改编版"]
+    O["01 · 红莉栖 V1.0<br/>observer0703 原始版"]
+    A["02 · 红莉栖改良版<br/>AimeeAngelia"]
+    E["03 · 铃羽社区改编版<br/>ExplosioN"]
     S1["04 · 铃羽 V1.2<br/>装饰精修版"]
     S2["05 · 铃羽 V2.0<br/>NFC + LED"]
 
@@ -16,6 +55,12 @@ flowchart LR
     O -->|角色改编基础| E
     E -->|工程整理与装饰精修| S1
     S1 -->|增加 NFC 与 LED| S2
+
+    click O "./01-kurisu-original/README.md" "红莉栖 V1.0 原始版"
+    click A "./02-kurisu-refined/README.md" "红莉栖改良版"
+    click E "./03-suzuha-community-adaptation/README.md" "铃羽社区改编版"
+    click S1 "./04-suzuha-v1.2-decorative/README.md" "铃羽 V1.2 装饰精修版"
+    click S2 "./05-suzuha-v2.0-nfc-led/README.md" "铃羽 V2.0 NFC + LED"
 ```
 
 ### 线型说明
@@ -26,7 +71,9 @@ flowchart LR
 
 ## 节点资料卡
 
-### 01 · observer0703 原始红莉栖沉金 PCB
+### 01 · 红莉栖 V1.0 原始版
+
+[打开版本 README](./01-kurisu-original/README.md)
 
 > 图例：待补
 
@@ -40,6 +87,8 @@ flowchart LR
 
 ### 02 · AimeeAngelia 红莉栖改良版
 
+[打开版本 README](./02-kurisu-refined/README.md)
+
 > 图例：待补
 
 - 作者：AimeeAngelia
@@ -51,6 +100,8 @@ flowchart LR
 - 状态：外部来源
 
 ### 03 · ExplosioN 铃羽社区改编版
+
+[打开版本 README](./03-suzuha-community-adaptation/README.md)
 
 > 图例：待补
 
@@ -65,6 +116,8 @@ flowchart LR
 
 ### 04 · 铃羽 V1.2 装饰精修版
 
+[打开版本 README](./04-suzuha-v1.2-decorative/README.md)
+
 > 图例：待补
 
 - 作者：本项目制作
@@ -75,6 +128,8 @@ flowchart LR
 - 状态：第二稿已完成，待实物打样验证
 
 ### 05 · 铃羽 V2.0 NFC + LED
+
+[打开版本 README](./05-suzuha-v2.0-nfc-led/README.md)
 
 > 图例：待补
 
