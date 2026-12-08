@@ -72,6 +72,10 @@ flowchart LR
 
 仓库按版本分别保存 EPro2 工程、已提供的 Gerber 制造文件和便于浏览的预览图。铃羽社区 V1.0 原作者未提供 Gerber，铃羽 V1.2 当前归档也没有 Gerber 输出。每个版本目录的 README 记录现有文件和验证状态。
 
+## 开发资源
+
+LabMem 系列的完整开发资源包（工程、Gerber、源素材、预览、导出报告）见 [resources/](./resources/README.md)。
+
 ## 授权
 
 本项目禁止商业用途，完整授权与使用说明见根目录 [LICENSE.md](../LICENSE.md)。
